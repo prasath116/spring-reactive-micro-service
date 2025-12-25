@@ -7,7 +7,7 @@
 		<groupId>com.prs.services</groupId>
 		<artifactId>reactive-micro-service</artifactId>
 		<version>1.1</version>
-		<relativePath />
+		<relativePath>../reactive-micro-service/pom.xml</relativePath>
 	</parent>
 
 	<groupId>com.prs.utils</groupId>
